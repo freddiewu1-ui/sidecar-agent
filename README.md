@@ -4,9 +4,8 @@
 
 ## 提交信息
 
-- GitHub 仓库：**待上传后填写**
-- 提交时请将本项目完整上传到 GitHub，并把上面的“待上传后填写”替换为仓库链接。
-- 仓库需要设置为评审方可访问（公开仓库，或提前添加评审方账号权限）。
+- GitHub 仓库：[freddiewu1-ui/sidecar-agent](https://github.com/freddiewu1-ui/sidecar-agent)
+- 仓库为公开仓库，评审方可以直接访问。
 
 ## 当前可运行版本
 

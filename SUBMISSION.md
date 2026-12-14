@@ -6,9 +6,9 @@ Sidecar 让用户继续使用手机前台，同时在隔离执行屏中根据自
 
 ## 提交项 1：GitHub 仓库
 
-GitHub 仓库链接：**待上传后填写**
+GitHub 仓库链接：[https://github.com/freddiewu1-ui/sidecar-agent](https://github.com/freddiewu1-ui/sidecar-agent)
 
-上传完成后，请将上面的文字替换为实际仓库地址，并确认评审方拥有访问权限。提交仓库时保留整个项目目录，不要只上传 `static` 文件夹。
+仓库为公开仓库，评审方可以直接访问。提交仓库时保留整个项目目录，不要只上传 `static` 文件夹。
 
 ## 提交项 3：技术选型说明
 
