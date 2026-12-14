@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sidecar · 手机旁路 Agent</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">S</span><div><strong>Sidecar</strong><small>手机旁路 Agent</small></div></div>
+      <div class="connection"><span class="pulse"></span>隔离显示 · 已连接</div>
+    </header>
+
+    <section class="hero">
+      <div><p class="eyebrow">BACKGROUND TASKS, WITHOUT INTERRUPTIONS</p><h1>你继续用手机，<em>Agent 在旁路完成任务。</em></h1><p class="sub">左侧是用户正在使用的前台 App，右侧是 Agent 的隔离执行屏。两个世界互不抢焦点。</p></div>
+      <div class="trust"><span>⌁</span><div><b>不抢输入</b><small>后台操作 · 可随时接管</small></div></div>
+    </section>
+
+    <section class="workspace">
+      <div class="panel user-panel">
+        <div class="panel-head"><div><span class="kicker">USER DISPLAY</span><h2>你的前台</h2></div><span class="safe-pill">● 正常使用</span></div>
+        <div class="phone user-phone">
+          <div class="phone-top"><span>9:41</span><span>▮▮▮  Wi-Fi  ᛒ</span></div>
+          <div class="chat-head"><span class="avatar">L</span><div><b>工作群</b><small>12 人 · 在线</small></div><span class="dots">•••</span></div>
+          <div class="chat-body" id="chatBody"><div class="bubble other">下午的会议资料我放群文件了</div><div class="bubble other">你看一下第三页的市场数据 👀</div><div class="time">刚刚</div><div class="bubble self">收到，我现在看一下～</div></div>
+          <div class="chat-input"><span>+</span><div id="typingPreview">继续聊天，不会被 Agent 打断</div><span>☺</span></div>
+        </div>
+        <div class="panel-foot"><span class="key-dot"></span><span>焦点锁定在前台 · 键盘可用</span><button id="sendChat">模拟发送</button></div>
+      </div>
+
+      <div class="bridge"><div class="bridge-line"></div><div class="bridge-icon">↗</div><small>后台旁路</small><div class="bridge-line"></div></div>
+
+      <div class="panel agent-panel">
+        <div class="panel-head"><div><span class="kicker accent">AGENT DISPLAY</span><h2>Agent 的隔离屏</h2></div><span class="running-pill" id="runningPill">● 待命</span></div>
+        <div class="phone agent-phone" id="agentPhone"></div>
+        <div class="panel-foot"><span class="key-dot accent-dot"></span><span id="agentFoot">尚未开始任务</span><span class="observe-tag">LIVE OBSERVATION</span></div>
+      </div>
+    </section>
+
+    <section class="control-row">
+      <div class="task-card"><div class="task-label">告诉 Agent 你想做什么</div><div class="task-form"><input id="taskInput" value="帮我找一款 50 元以内的 Type-C 数据线，选评价较好的，加入购物车，但不要支付" /><button id="startBtn">开始后台执行 <span>↗</span></button></div><div class="quick-tasks" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:9px"><button data-task="帮我找一款 50 元以内的 Type-C 数据线，选评价较好的，加入购物车，但不要支付">购物</button><button data-task="明天上午 9 点提醒我给客户发送合同">提醒</button><button data-task="把这篇文章保存到稍后阅读，并添加标签 AI">收藏文章</button><button data-task="把下载文件夹里的 PDF 整理到工作资料文件夹">整理文件</button><button data-task="帮我查一下上海到杭州最早的三班高铁">查信息</button><button data-task="把这段文字整理成一份会议纪要">做总结</button></div><div class="task-hint">Agent 会先理解任务，再选择对应 App、动作和验证方式。</div></div>
+      <div class="status-card"><div class="status-label"><span class="tiny-pulse"></span>STATUS</div><div id="statusText">等待任务</div><div class="progress"><i id="progressBar"></i></div><small id="statusSub">后台隔离通道已就绪</small></div>
+    </section>
+
+    <section class="lower-grid">
+      <div class="log-card"><div class="section-title"><span>Agent 观察记录</span><small>Observe → Decide → Act → Verify</small></div><div id="eventLog" class="event-log"><div class="empty">输入任务后，这里会显示 Agent 的真实决策过程。</div></div></div>
+      <div class="handoff-card" id="handoffCard"><div class="handoff-icon">✓</div><div><span class="kicker">USER HANDOFF</span><h3>用户始终拥有最后一步</h3><p>遇到登录、验证码、支付等高风险动作，Sidecar 会停下并请求你接管。</p></div></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
